@@ -1,0 +1,99 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family:Arial, sans-serif;background:#000;color:#fff}
+a{color:#3897f0;text-decoration:none}
+
+.page{max-width:935px;margin:32px auto;padding:0 16px}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid #222}
+.brand img{height:28px;filter:invert(1)}
+
+.profile{display:flex;gap:32px;padding:20px 0;align-items:center}
+.avatar{width:150px;height:150px;border-radius:50%;padding:3px;
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#000}
+.meta{flex:1}
+.meta .row{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.username{font-size:24px;font-weight:600}
+.actions{display:flex;gap:8px}
+
+.btn{padding:6px 16px;border-radius:8px;border:1px solid #333;background:#111;color:#fff;cursor:pointer;transition:all .2s}
+.btn:hover{background:#222}
+.btn.following{background:#222;color:#fff}
+.btn.follow{background:#0095f6;color:#fff}
+
+.stats{display:flex;gap:22px;font-size:14px}
+.stat strong{font-weight:700;margin-right:6px}
+.bio{margin-top:12px;line-height:1.4}
+.muted{color:#aaa;font-size:14px}
+
+.highlights{display:flex;gap:12px;margin:18px 0;overflow:auto}
+.highlight{width:70px;flex:0 0 70px;text-align:center;cursor:pointer}
+.highlight .ring{width:70px;height:70px;border-radius:50%;overflow:hidden;border:2px solid #333;display:flex;align-items:center;justify-content:center}
+.highlight img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.highlight p{font-size:11px;margin-top:6px;color:#fff}
+
+.tabs{display:flex;justify-content:center;gap:60px;border-top:1px solid #222;border-bottom:1px solid #222;margin-top:18px;padding:8px 0}
+.tab{cursor:pointer;color:#aaa;transition:color .2s}
+.tab svg{display:block}
+.tab.active{color:#fff}
+.tab:hover{color:#fff}
+
+.posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:2px}
+.post{position:relative;padding-top:100%;background:#111;overflow:hidden}
+.post img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;z-index:60}
+.lightbox.open{display:flex}
+.lightbox .content{max-width:900px;width:calc(100% - 40px);background:#000;border-radius:10px;overflow:hidden;position:relative}
+.lightbox img{width:100%;height:auto;display:block}
+.lightbox .close-btn{position:absolute;top:10px;right:10px;font-size:22px;cursor:pointer;color:#fff}
+/* ------------------------
+   STORIES FULLSCREEN
+------------------------- */
+.story-modal {
+  position:fixed;
+  inset:0;
+  background:#000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  z-index:100;
+}
+.story-modal.active {
+  display:flex;
+}
+.story-modal img {
+  max-height:90%;
+  max-width:95%;
+  object-fit:contain;
+  border-radius:12px;
+}
+.story-bar {
+  position:absolute;
+  top:10px;
+  left:10px;
+  right:10px;
+  height:4px;
+  background:rgba(255,255,255,0.2);
+  border-radius:2px;
+  overflow:hidden;
+}
+.story-progress {
+  height:100%;
+  width:0%;
+  background:#fff;
+  transition:width linear;
+}
+.topbar {
+  display:flex;
+  align-items:center;
+  padding:8px 16px;
+  border-bottom:1px solid #222;
+}
+
+.brand img {
+  height:30px; /* altura igual à do Instagram */
+  object-fit:contain;
+  filter:invert(1); /* deixa branco no fundo preto */
+}
